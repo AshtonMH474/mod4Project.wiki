@@ -1,5 +1,5 @@
 ## Database Schema
 
-![Database copy](https://github.com/user-attachments/assets/5f4decb6-4f2b-4c23-a223-dad506434189)
 
+![Database copy](https://github.com/user-attachments/assets/e6ddb2ff-cf4f-4fe6-8224-ec55ad6b55a0)
 
