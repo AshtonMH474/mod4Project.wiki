@@ -15,3 +15,6 @@ https://github.com/AshtonMH474/mod4Project/wiki/CRUD
 
 ## README 
 https://github.com/AshtonMH474/mod4Project/wiki/README
+
+## Wireframes 
+https://github.com/AshtonMH474/mod4Project/wiki/WireFrames
