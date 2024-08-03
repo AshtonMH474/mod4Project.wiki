@@ -12,3 +12,6 @@ https://github.com/AshtonMH474/mod4Project/wiki/Frontend-Routes
 
 ## CRUD
 https://github.com/AshtonMH474/mod4Project/wiki/CRUD
+
+## README 
+https://github.com/AshtonMH474/mod4Project/wiki/README
